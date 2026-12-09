@@ -1,0 +1,5 @@
+I built ShopZone, a shopping cart website in React.
+
+12 products on the home page, an Add to Cart button on every card, and a cart panel that shows quantities, Remove, and the subtotal.
+
+Live here: https://superb-taiyaki-861735.netlify.app

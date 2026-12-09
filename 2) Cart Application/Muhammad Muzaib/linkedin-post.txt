@@ -1,0 +1,5 @@
+I built Nexora, a shopping cart website in React.
+
+You can search products, browse by category, and add items to your bag. The bag shows each item with its quantity and the subtotal.
+
+Live here: https://nexora-my.vercel.app
