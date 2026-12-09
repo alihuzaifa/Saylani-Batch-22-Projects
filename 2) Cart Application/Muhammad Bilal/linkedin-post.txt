@@ -1,0 +1,5 @@
+I built MyStore, a shopping cart website in React.
+
+You browse 15 products, add them to the cart with one click, and the cart count updates in the header. The cart page lists everything you picked with the total and a Remove button.
+
+Live here: https://ecommerce-website-react-zz7e.vercel.app
